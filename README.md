@@ -30,8 +30,7 @@
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
   <div>
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=LucasEmanuel-code
-&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=4CAF50&icon_color=4CAF50&text_color=FFFFFF"/>
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=LucasEmanuel-code&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=4CAF50&icon_color=4CAF50&text_color=FFFFFF"/>
     <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=LucasEmanuel-code&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=4CAF50&text_color=FFFFFF"/>
   </div>
 </div>
