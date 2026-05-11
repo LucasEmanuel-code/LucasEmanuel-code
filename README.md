@@ -1,28 +1,31 @@
-<h1 align="center">👋 Olá, eu sou o Lucas Emanuel!</h1>
+<!-- HEADER ANIMADO -->
+<h1 align="center">
+  👋 Olá, eu sou o Lucas Emanuel
+</h1>
 
 <p align="center">
-  🎓 Estudante do <strong>Curso Técnico em Desenvolvimento de Sistemas</strong> na <a href="https://www.uninter.com/">Uninter</a><br>
-  💻 Apaixonado por tecnologia, programação e aprendizado contínuo
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7D0FF7&background=9C16FF00&center=true&width=435&lines=Desenvolvedor+C%23+e+.Net;Sempre+Estudando+;Desenvolvedor+Back-End;Sempre+evoluindo" alt="Typing SVG" />
+  </a>
 </p>
+
+---
+
+🚀 Sobre mim
+
+💻 Desenvolvedor focado em **Back-end com C# e .NET**  
+📚 Estudante de Desenvolvimento de Sistemas  
+🔥 Construindo projetos práticos e evoluindo diariamente  
+🎯 Buscando minha primeira oportunidade como desenvolvedo
 
 ---
 
 ### 🛠️ Tecnologias que utilizo
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg" width="45" height="45" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" witdh="45" height="45" />
-  
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,github" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql" />
 </p>
-
 
 ---
 
