@@ -22,7 +22,7 @@
 
 ### 🛠️ Tecnologias que utilizo
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,git" />
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,github" />
   <img src="https://skillicons.dev/icons?i=postgresql" />
 </p>
